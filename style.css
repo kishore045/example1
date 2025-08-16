@@ -1,0 +1,105 @@
+.navbar{
+    display: inline-block;
+    width: 100%;
+    background-color: black;
+    color: white;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    padding-left: 20px;
+}
+.heading{
+    display:inline;
+}
+ul,li{
+    display:inline;
+}
+ul{
+    margin-left: 800px;
+
+}
+li{
+    margin-left:50px;
+}
+.btn-1{
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 4px;
+    width: 400px;
+}
+.ph-1{
+    display: inline-block;
+    width: 200px;
+    height: 300px;
+    border-color: black;
+    border-width: 5px;
+    border-style:solid ;
+}
+.p1{
+    text-align: center;
+}
+.img1{
+    width:200px ;
+    height:200px;
+
+}
+.ph-2{
+    display: inline-block;
+    width: 200px;
+    height: 300px;
+    border-color: black;
+    border-width: 5px;
+    border-style:solid ;
+}
+.p2{
+    text-align: center;
+}
+.img2{
+    width:200px ;
+    height:200px;
+
+}
+.ph-3{
+    display: inline-block;
+    width: 200px;
+    height: 300px;
+    border-color: black;
+    border-width: 5px;
+    border-style:solid ;
+}
+.p3{
+    text-align: center;
+}
+.img3{
+    width:200px ;
+    height:200px;
+}
+.tot-pro{
+    margin-top:20px;
+}
+.about{
+    text-align: center;
+}
+.ph-1{
+    color: black;
+    background-color: white;
+}
+.ph-1:hover{
+    color: white;
+    background-color: black;
+}
+.ph-2{
+    color: black;
+    background-color: white;
+}
+.ph-2:hover{
+    color: white;
+    background-color: black;
+}
+.ph-3{
+    color: black;
+    background-color: white;
+}
+.ph-3:hover{
+    color: white;
+    background-color: black;
+}
